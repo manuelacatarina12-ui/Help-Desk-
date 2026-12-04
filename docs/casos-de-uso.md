@@ -55,5 +55,22 @@
      1. O usuário acessa a lista de chamados.
      2. Seleciona o chamado que deseja editar.
      3. Clica na opção de editar.
-     4. Altera as informações necessárias
-     5. Salva as 
+     4. Altera as informações necessárias.
+     5. Salva as alterações.
+     6. O sistema atualiza o chamado.
+
+   O chamado passa a apresentar as informações atualizadas.
+
+- Caso de Uso 5 - Excluir chamado:
+   Ator: Usuário do aplicativo.
+
+   Objetivo: Remover um chamado que não é mais necessário.
+
+   Fluxo principal:
+    1. O usuário acessa a lista de chamados.
+    2. Seleciona o chamado que deseja excluir.
+    3. Clica na opção de excluir.
+    4. Confirma a exclusão, caso o sistema solicite.
+    5. O sistema remove o chamado da lista.
+
+  O chamado é excluído do aplicativo.
